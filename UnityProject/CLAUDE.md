@@ -7,6 +7,9 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - When uncertain about architecture choices or optimisations before writing code, always ask first rather than making assumptions.
 - This applies to: class design, data structures, design patterns, performance trade-offs, and any decision where multiple valid approaches exist.
 - A short question before writing is always preferred over a long rewrite after.
+- Do exactly what I ask — no unrequested extra work. Don't add checks, reviews, audits or
+  verifications I didn't ask for (e.g. re-inspecting an updated file's content when I only asked
+  to swap it). If you think an extra step is worth doing, mention it in one line and let me decide.
 
 ## Coding Convention
 

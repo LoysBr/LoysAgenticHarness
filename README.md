@@ -33,7 +33,7 @@ I have adopted several [Matt Pocock's skills](https://github.com/mattpocock/skil
 
 ## Glossary
 
-If you already have a sort of design document or just an idea, before writing the Destination Spec you may want to make your concepts clear, both for you and the Agents. Use **/grill-with-docs** to fill the [CONTEXT.md]("UnityProject\CONTEXT.md"). 
+If you already have a sort of design document or just an idea, before writing the Destination Spec you may want to make your concepts clear, both for you and the Agents. Use **/grill-with-docs** to fill the [CONTEXT.md]("UnityProject\CONTEXT.md").
 
 ## Destination Spec
 
@@ -42,7 +42,7 @@ You can use **/wayfinder** skill to create it.
 
 ## Tasks Organized in Releases
 
-Agents need to keep their "context" (memory frame) relatively small to stay "smart". 200K tokens seems a good maximum to respect. So the goal of a good task management system is to divide big efforts into smaller ones. A second important thing I learned: you need to keep the control on your code, or "keep ownership" as they say. And of course, control the work done. That's why I chose to split my project development into **Releases**: specs files both Agents or Humans can read (located in `docs\objectives\releases`). At the end of each Release, the project should be in a testable state. So you can test it yourself, review the code, debug, and possibly fix some stuff. It's also a good time to think "are my objectvies still the same?" and maybe edit the **Destination Spec** or the next **Releases** plan.
+Agents need to keep their "context" (memory frame) relatively small to stay "smart". 200K tokens seems a good maximum to respect. So the goal of a good task management system is to divide big efforts into smaller ones. A second important thing I learned: you need to keep the control on your code, or "keep ownership" as they say. And of course, control the work done. That's why I chose to split my project development into **Releases**: specs files both Agents or Humans can read (located in `docs\objectives\releases`). At the end of each Release, the project should be in a testable state. So you can test it yourself, review the code, debug, and possibly fix some stuff. It's also a good time to think "are my objectives still the same?" and maybe edit the **Destination Spec** or the next **Releases** plan.
 
 TODO: create a skill to create a release plan.
 TODO: create a skill to write a release spec.

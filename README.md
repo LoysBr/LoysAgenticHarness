@@ -24,7 +24,7 @@ I have adopted several [Matt Pocock's skills](https://github.com/mattpocock/skil
 
 Lucas improved Matt's `/grill-me` into his own `/lplan`. It's like `/grill-me` but you don't have to read as much and save a lot of time, while you can still keep control.
 
-You can find this very nice skill in `/Common` folder. Here is [Lucas Git repo]("https://github.com/lucasmeijer/lucas-skills/blob/main/skills/lplan/SKILL.md").
+You can find this very nice skill in `/Common` folder. Here is [Lucas Git repo](https://github.com/lucasmeijer/lucas-skills/blob/main/skills/lplan/SKILL.md).
 
 ### Workflow
 

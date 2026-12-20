@@ -20,6 +20,12 @@ down across seven days.
 
 I have adopted several [Matt Pocock's skills](https://github.com/mattpocock/skills) and edited them a bit to fit my own needs: making small Unity Projects. The main difference is the organisation of the work in big blocks I call **Releases**.
 
+## Lucas Meijer Skill "lplan"
+
+Lucas improved Matt's `/grill-me` into his own `/lplan`. It's like `/grill-me` but you don't have to read as much and save a lot of time, while you can still keep control.
+
+You can find this very nice skill in `/Common` folder. Here is [Lucas Git repo]("https://github.com/lucasmeijer/lucas-skills/blob/main/skills/lplan/SKILL.md").
+
 ### Workflow
 
 1. Write the [Destination Spec]("UnityProject\docs\objectives\destinationSpec.md") + Define a precise glossary in [CONTEXT.md]("UnityProject\CONTEXT.md")
